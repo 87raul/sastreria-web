@@ -352,7 +352,7 @@ width: 420px;
 .hero-marcas .marcas-circle-container {
     position: relative;
     width: min(940px, 88vw) !important; /* Ancho reducido para juntar laterales */
-    height: 460px !important;            /* Alto reducido para cerrar la vertical */
+    height: 520px !important;            /* Alto reducido para cerrar la vertical */
     margin-top: 200px !important;
     display: flex;
     justify-content: center;
@@ -425,16 +425,16 @@ width: 420px;
 .hero-marcas .pos-6  { top: 195px !important; right: 4% !important; left: auto !important; }             /* Sebago */
 
 /* LATERALES INFERIORES (Nivel 5) */
-.hero-marcas .pos-12 { top: 285px !important; left: 10% !important; right: auto !important; }             /* Lottusse */
-.hero-marcas .pos-7  { top: 285px !important; right: 10% !important; left: auto !important; }            /* Tombolini */
+.hero-marcas .pos-12 { top: 285px !important; left: 12% !important; right: auto !important; }             /* Lottusse */
+.hero-marcas .pos-7  { top: 285px !important; right: 12% !important; left: auto !important; }            /* Tombolini */
 
 /* DIAGONALES INFERIORES (Nivel 6) */
-.hero-marcas .pos-11 { top: 345px !important; left: 20% !important; right: auto !important; }             /* Loro Piana */
-.hero-marcas .pos-8  { top: 345px !important; right: 20% !important; left: auto !important; }            /* Trussardi */
+.hero-marcas .pos-11 { top: 354px !important; left: 21% !important; right: auto !important; }             /* Loro Piana */
+.hero-marcas .pos-8  { top: 354px !important; right: 21% !important; left: auto !important; }            /* Trussardi */
 
 /* BASE INFERIOR (Nivel 7) */
-.hero-marcas .pos-10 { top: 400px !important; left: 31% !important; right: auto !important; }             /* Patadegayo */
-.hero-marcas .pos-9  { top: 400px !important; left: 50% !important; right: auto !important; transform: translateX(-50%) !important; } /* Etiem */
+.hero-marcas .pos-10 { top: 420px !important; left: 35% !important; right: auto !important; }             /* Patadegayo */
+.hero-marcas .pos-9  { top: 420px !important; left: 57% !important; right: auto !important; transform: translateX(-50%) !important; } /* Etiem */
 
 /* ==========================================
    RESPONSIVE MÓVILES
