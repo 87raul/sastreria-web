@@ -333,95 +333,134 @@ width: 420px;
     }
 }
 
+/* ==========================================
+   MARCAS - SOLUCIÓN DEFINITIVA Y COMPACTA
+   ========================================== */
 
-/* TÍTULO Y DESCRIPCIÓN */
-.hero-content {
-    position: relative;
-    width: 100%;
-    min-height: 100vh;
-    box-sizing: border-box;
-}
-
-.marcas-heading {
-    position: absolute;
-    top: 75%;
-    left: 0;
-    width: 100%;
-    padding: 0 20px;
-    box-sizing: border-box;
-    text-align: center;
-    color: white;
-    z-index: 11;
-}
-
-.marcas-heading h1 {
-    display: block;
-    width: 100%;
-    margin: 0 0 12px;
-    font-size: 42px;
-    line-height: 1.2;
-}
-
-.marcas-heading p {
-    display: block;
-    width: 100%;
-    margin: 0;
-    font-size: 18px;
-    line-height: 1.5;
-}
-
-/* LOGOS: DOS FILAS DE CUATRO */
-.brands-row {
-    position: absolute;
-    top: 38%;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(1000px, 90%);
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    column-gap: 35px;
-    row-gap: 30px;
-    justify-items: center;
+/* 1. Contenedor Hero */
+.hero-marcas {
+    height: 100vh;
+    min-height: 850px;
+    display: flex;
+    justify-content: center;
     align-items: center;
-    margin: 0;
-    z-index: 10;
+    position: relative;
+    overflow: hidden;
 }
 
-.brands-row img {
-    display: block;
-    width: 100%;
-    max-width: 210px;
-    height: 82px;
-    padding: 5px;
-    box-sizing: border-box;
+/* 2. Contenedor del óvalo compacto */
+.hero-marcas .marcas-circle-container {
+    position: relative;
+    width: min(940px, 88vw) !important; /* Ancho reducido para juntar laterales */
+    height: 460px !important;            /* Alto reducido para cerrar la vertical */
+    margin-top: 200px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3. Texto Central */
+.hero-marcas .marcas-center-text {
+    text-align: center;
+    color: #ffffff;
+    z-index: 5;
+    pointer-events: none;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-marcas .marcas-center-text .subtitle,
+.hero-marcas .marcas-heading p {
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.hero-marcas .marcas-center-text h1,
+.hero-marcas .marcas-heading h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* 4. Cajas de logotipos compactas */
+.hero-marcas .logo-box {
+    position: absolute;
+    width: 110px !important;
+    height: 42px !important;
+    background: #ffffff;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    z-index: 4;
+}
+
+.hero-marcas .logo-box img {
+    max-width: 100%;
+    max-height: 100%;
     object-fit: contain;
-    background: white;
     filter: grayscale(100%);
 }
 
-/* MÓVILES */
-@media (max-width: 650px) {
-    .marcas-heading {
-        top: 65%;
+/* ==========================================
+   COORDENADAS CERRADAS Y UNIFORMES (13 LOGOS)
+   ========================================== */
+
+/* ARRIBA (Nivel 1 y 2) */
+.hero-marcas .pos-3  { top: 15px !important;  left: 50% !important; transform: translateX(-50%) !important; } /* Corneliani */
+.hero-marcas .pos-2  { top: 40px !important;  left: 28% !important; right: auto !important; }              /* Breuer */
+.hero-marcas .pos-4  { top: 40px !important;  right: 28% !important; left: auto !important; }             /* Hetregó */
+
+/* LATERALES SUPERIORES (Nivel 3) */
+.hero-marcas .pos-1  { top: 105px !important; left: 12% !important; right: auto !important; }             /* Altea */
+.hero-marcas .pos-5  { top: 105px !important; right: 12% !important; left: auto !important; }            /* Meyer */
+
+/* LATERALES CENTRALES (Nivel 4) */
+.hero-marcas .pos-13 { top: 195px !important; left: 4% !important; right: auto !important; }              /* MMX */
+.hero-marcas .pos-6  { top: 195px !important; right: 4% !important; left: auto !important; }             /* Sebago */
+
+/* LATERALES INFERIORES (Nivel 5) */
+.hero-marcas .pos-12 { top: 285px !important; left: 10% !important; right: auto !important; }             /* Lottusse */
+.hero-marcas .pos-7  { top: 285px !important; right: 10% !important; left: auto !important; }            /* Tombolini */
+
+/* DIAGONALES INFERIORES (Nivel 6) */
+.hero-marcas .pos-11 { top: 345px !important; left: 20% !important; right: auto !important; }             /* Loro Piana */
+.hero-marcas .pos-8  { top: 345px !important; right: 20% !important; left: auto !important; }            /* Trussardi */
+
+/* BASE INFERIOR (Nivel 7) */
+.hero-marcas .pos-10 { top: 400px !important; left: 31% !important; right: auto !important; }             /* Patadegayo */
+.hero-marcas .pos-9  { top: 400px !important; left: 50% !important; right: auto !important; transform: translateX(-50%) !important; } /* Etiem */
+
+/* ==========================================
+   RESPONSIVE MÓVILES
+   ========================================== */
+@media (max-width: 850px) {
+    .hero-marcas {
+        height: auto;
+        padding-top: 140px;
+        padding-bottom: 60px;
     }
 
-    .marcas-heading h1 {
-        font-size: 32px;
+    .hero-marcas .marcas-circle-container {
+        height: auto !important;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 0 !important;
     }
 
-    .marcas-heading p {
-        font-size: 16px;
-    }
-
-    .brands-row {
-        top: 36%;
-        width: 92%;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 18px;
-        row-gap: 20px;
-    }
-
-    .brands-row img {
-        height: 70px;
+    .hero-marcas .logo-box {
+        position: relative;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        transform: none !important;
+        width: 140px !important;
+        height: 50px !important;
     }
 }
