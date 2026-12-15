@@ -309,7 +309,7 @@ width: 420px;
 
 /* Franja marfil entre las secciones */
 .sastreria-separador {
-    height: 50px;
+    height: 0px;
     background-color: #f5f1eb;
 }
 
