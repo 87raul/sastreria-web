@@ -281,7 +281,7 @@ width: 420px;
 /* Colocar el segundo texto sobre la misma fotografía */
 .sastreria-hero .sastreria-intro {
     position: absolute;
-    top: 68%;
+    top: 74%;
     left: 50%;
     transform: translateX(-50%);
     width: 90%;
