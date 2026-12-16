@@ -341,12 +341,15 @@ width: 420px;
 /* 1. Contenedor Hero */
 .hero-marcas {
     height: 100vh;
-    min-height: 850px;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
     overflow: hidden;
+    background-color: #222;
 }
 
 /* 2. Contenedor del óvalo compacto */
@@ -466,4 +469,21 @@ width: 420px;
         width: 140px !important;
         height: 50px !important;
     }
+}
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #000 !important;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.hero-marcas {
+    height: 100vh !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #000 !important;
 }
