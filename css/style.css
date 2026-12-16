@@ -346,7 +346,7 @@ width: 420px;
     margin: 0;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     position: relative;
     overflow: hidden;
     background-color: #222;
@@ -355,9 +355,9 @@ width: 420px;
 /* 2. Contenedor del óvalo compacto */
 .hero-marcas .marcas-circle-container {
     position: relative;
-    width: min(940px, 88vw) !important; /* Ancho reducido para juntar laterales */
-    height: 520px !important;            /* Alto reducido para cerrar la vertical */
-    margin-top: 200px !important;
+    width: min(940px, 88vw) !important;
+    height: 520px !important;
+    margin-top: 320px !important;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -469,21 +469,4 @@ width: 420px;
         width: 140px !important;
         height: 50px !important;
     }
-}
-html, body {
-    margin: 0 !important;
-    padding: 0 !important;
-    background: #000 !important;
-}
-
-body {
-    overflow-x: hidden;
-}
-
-.hero-marcas {
-    height: 100vh !important;
-    min-height: 100vh !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    background-color: #000 !important;
 }
